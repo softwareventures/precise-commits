@@ -57,7 +57,7 @@
     "commitizen": "4.3.2",
     "cz-conventional-changelog": "3.3.0",
     "eslint": "9.39.5",
-    "eslint-config-prettier": "10.1.9",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-import": "2.32.0",
     "eslint-plugin-jsdoc": "62.9.0",
     "eslint-plugin-prefer-arrow": "1.2.3",
